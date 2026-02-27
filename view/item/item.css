@@ -1,0 +1,149 @@
+/* ================================================
+   Module Download — Vue Fiche (item)
+   col3 gauche : image → version → date → auteur → licence → dl → bouton
+   col9 droite : contenu TinyMCE
+   ================================================ */
+
+/* ── Panneau gauche ── */
+.itemInfo {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 0;
+    overflow: hidden;
+}
+
+/* Image pleine largeur en haut */
+.itemInfo-thumb {
+    width: 100%;
+    background: #edf2f7;
+    border-bottom: 1px solid #e2e8f0;
+}
+.downloadItemPicture {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 0;
+    border: none;
+    box-shadow: none;
+    margin: 0;
+}
+
+/* Lignes d'informations */
+.itemInfo-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+    padding: 7px 12px;
+    border-bottom: 1px solid #edf2f7;
+    font-size: .87em;
+    line-height: 1.4;
+}
+.itemInfo-row:last-of-type {
+    border-bottom: none;
+}
+.itemInfo-label {
+    font-weight: 700;
+    color: #64748b;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+.itemInfo-value {
+    color: #1e293b;
+    text-align: right;
+    word-break: break-word;
+}
+/* Compteur downloads — mis en valeur */
+.itemInfo-stat {
+    font-size: 1.15em;
+    font-weight: 700;
+    color: #3182ce;
+}
+
+/* Bouton télécharger en bas */
+.itemInfo-btn {
+    padding: 12px;
+    border-top: 1px solid #e2e8f0;
+    background: #f1f5f9;
+}
+#downloadItemFile {
+    display: block;
+    width: 100%;
+    text-align: center;
+    border-radius: 7px;
+    font-weight: 600;
+}
+
+/* ── Panneau droit : contenu ── */
+.itemContent {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 18px 20px;
+    min-height: 200px;
+    line-height: 1.65;
+}
+.itemContent h1:first-child,
+.itemContent h2:first-child,
+.itemContent h3:first-child {
+    margin-top: 0;
+}
+
+/* Pied de fiche */
+.downloadDate {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    font-size: .82em;
+    font-style: italic;
+    color: #6b7280;
+    padding-top: 10px;
+    border-top: 1px solid #e8edf4;
+    margin-top: 12px;
+}
+.downloadDate a {
+    font-style: normal;
+    font-weight: 600;
+    font-size: 1em;
+}
+#rssFeed {
+    margin-left: auto;
+}
+#rssFeed p {
+    display: inline;
+    vertical-align: middle;
+}
+
+/* Commentaires */
+#sectionTitle { margin-top: 0; margin-bottom: 5px; }
+
+#downloadItemOr,
+#downloaditemOr {
+    padding: 10px;
+    text-align: center;
+    color: #94a3b8;
+    font-weight: 600;
+}
+
+.downloadCommentContent {
+    margin-top: 6px;
+    line-height: 1.5;
+}
+
+/* Images flottantes dans le contenu */
+.downloadItemPictureleft  { float: left;  margin: 10px 14px 8px 0; }
+.downloadItemPictureright { float: right; margin: 10px 0 8px 14px; }
+.pict20  { width: 20%; }
+.pict30  { width: 30%; }
+.pict40  { width: 40%; }
+.pict50  { width: 50%; }
+.pict100 { width: 100%; margin: 12px 0 16px 0; }
+
+/* Responsive */
+@media (max-width: 767px) {
+    .itemContent { min-height: 0; margin-bottom: 12px; }
+    .downloadDate { flex-direction: column; align-items: flex-start; gap: 4px; }
+    #rssFeed { margin-left: 0; }
+}

@@ -1,0 +1,44 @@
+/**
+ * This file is part of Zwii.
+ *
+ * For full copyright and license information, please see the LICENSE
+ * file that was distributed with this source code.
+ *
+ * @author Rémi Jean <remi.jean@outlook.com>
+ * @copyright Copyright (C) 2008-2018, Rémi Jean
+ * @author Frédéric Tempez <frederic.tempez@outlook.com>
+ * @copyright Copyright (C) 2018-2020, Frédéric Tempez
+ * @license GNU General Public License, version 3
+ * @link http://zwiicms.fr/
+ */
+
+
+/** NE PAS EFFACER
+* admin.css
+*/
+/* ── Éditeur Markdown ── */
+.mdNotice {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-left: 4px solid #3b82f6;
+    border-radius: 6px;
+    padding: 8px 14px;
+    font-size: .83em;
+    color: #1e40af;
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+.mdNotice code {
+    background: #dbeafe;
+    border-radius: 3px;
+    padding: 1px 5px;
+    font-size: .95em;
+    color: #1e3a8a;
+}
+.mdEditor {
+    min-height: 320px !important;
+    font-family: ui-monospace, 'SFMono-Regular', Consolas, monospace !important;
+    font-size: .92em !important;
+    line-height: 1.6 !important;
+    resize: vertical;
+}
